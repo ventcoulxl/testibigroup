@@ -1,0 +1,2947 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IBI Group SA — Holding malienne fondée par Ibrahima Diawara. Acteur incontournable en BTP, Aviation, Énergie, Transport et Agrobusiness en Afrique de l'Ouest.">
+    <meta name="keywords" content="IBI Group, Mali, BTP, Aviation, Énergie, Construction, Afrique, Bamako, Ibrahima Diawara">
+    <meta name="author" content="IBI Group SA">
+    <title>IBI Group SA — L'Excellence au Service de l'Afrique | Let's Keep Moving</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@300;400;500;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- AOS.js -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- Swiper.js -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <style>
+        /* ═══════════════════════════════════════
+           CSS RESET & VARIABLES
+           ═══════════════════════════════════════ */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --red-orange: #E84B2A;
+            --red-orange-dark: #c93d1f;
+            --red-orange-light: #ff6b4a;
+            --blue-dark: #2C5F8A;
+            --blue-darker: #1e4468;
+            --blue-light: #3a7ab5;
+            --white: #FFFFFF;
+            --gray-light: #F5F5F5;
+            --gray-text: #333333;
+            --gray-medium: #666666;
+            --gray-border: #e0e0e0;
+            --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+            --shadow-md: 0 4px 20px rgba(0,0,0,0.12);
+            --shadow-lg: 0 8px 40px rgba(0,0,0,0.16);
+            --shadow-xl: 0 16px 60px rgba(0,0,0,0.2);
+            --transition-fast: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-medium: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-slow: 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 20px;
+            --radius-xl: 30px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--gray-text);
+            background: var(--white);
+            overflow-x: hidden;
+            line-height: 1.7;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition-fast);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        ul { list-style: none; }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--blue-dark);
+            margin-bottom: 16px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--red-orange), var(--blue-dark));
+            border-radius: 2px;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: var(--gray-medium);
+            max-width: 600px;
+            margin: 20px auto 0;
+        }
+
+        /* ═══════════════════════════════════════
+           BUTTONS
+           ═══════════════════════════════════════ */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 32px;
+            border-radius: var(--radius-xl);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.95rem;
+            cursor: pointer;
+            border: none;
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition-fast);
+            letter-spacing: 0.5px;
+        }
+
+        .btn::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .btn:active::after {
+            width: 300px;
+            height: 300px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--blue-dark), var(--blue-light));
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(44, 95, 138, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(44, 95, 138, 0.5);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, var(--red-orange), var(--red-orange-light));
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(232, 75, 42, 0.4);
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(232, 75, 42, 0.5);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--blue-dark);
+            transform: translateY(-3px);
+        }
+
+        /* ═══════════════════════════════════════
+           NAVBAR
+           ═══════════════════════════════════════ */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 20px 0;
+            transition: var(--transition-medium);
+        }
+
+        .navbar.scrolled {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            padding: 12px 0;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.08);
+        }
+
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .navbar-logo {
+            display: flex;
+            align-items: center;
+            z-index: 1001;
+        }
+
+        .navbar-logo img {
+            height: 52px;
+            transition: var(--transition-fast);
+        }
+
+        .navbar.scrolled .navbar-logo img {
+            height: 44px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .nav-links a {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: rgba(255,255,255,0.95);
+            position: relative;
+            padding: 6px 0;
+        }
+
+        .navbar.scrolled .nav-links a {
+            color: var(--gray-text);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2.5px;
+            background: var(--red-orange);
+            transition: var(--transition-fast);
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .nav-links a:hover {
+            color: var(--red-orange-light);
+        }
+
+        .navbar.scrolled .nav-links a:hover {
+            color: var(--red-orange);
+        }
+
+        .nav-cta {
+            padding: 10px 24px !important;
+            background: linear-gradient(135deg, var(--red-orange), var(--red-orange-light)) !important;
+            color: var(--white) !important;
+            border-radius: var(--radius-xl) !important;
+            font-size: 0.82rem !important;
+            letter-spacing: 0.5px !important;
+            box-shadow: 0 4px 15px rgba(232, 75, 42, 0.3);
+        }
+
+        .nav-cta::after { display: none !important; }
+
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(232, 75, 42, 0.47) !important;
+            color: var(--white) !important;
+        }
+
+        /* Hamburger */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            cursor: pointer;
+            z-index: 1001;
+            padding: 6px;
+        }
+
+        .hamburger span {
+            width: 26px;
+            height: 3px;
+            background: var(--white);
+            border-radius: 3px;
+            transition: var(--transition-fast);
+        }
+
+        .navbar.scrolled .hamburger span {
+            background: var(--gray-text);
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(6px, 7px);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+            transform: translateX(-10px);
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(6px, -7px);
+        }
+
+        /* Mobile Menu */
+        .mobile-menu {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: linear-gradient(135deg, var(--blue-darker), var(--blue-dark));
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 28px;
+            z-index: 999;
+            opacity: 0;
+            transform: translateY(-100%);
+            transition: var(--transition-medium);
+        }
+
+        .mobile-menu.active {
+            display: flex;
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .mobile-menu a {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: var(--transition-fast);
+        }
+
+        .mobile-menu a:hover {
+            color: var(--red-orange);
+            transform: translateX(10px);
+        }
+
+        /* ═══════════════════════════════════════
+           HERO SECTION (Split Layout)
+           ═══════════════════════════════════════ */
+        .hero {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            min-height: 800px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-swiper {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+
+        .hero-swiper .swiper-slide {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-slide-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            transition: transform 8s ease-out;
+        }
+
+        .swiper-slide-active .hero-slide-bg {
+            transform: scale(1.1);
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                135deg,
+                rgba(24, 48, 73, 0.9) 0%,
+                rgba(44, 95, 138, 0.75) 50%,
+                rgba(232, 75, 42, 0.45) 100%
+            );
+            z-index: 1;
+        }
+
+        .hero .container {
+            position: relative;
+            z-index: 2;
+            padding-top: 80px; /* Space for Navbar */
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-left {
+            text-align: left;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 20px;
+            background: rgba(232, 75, 42, 0.15);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(232, 75, 42, 0.3);
+            border-radius: var(--radius-xl);
+            color: var(--white);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+
+        .hero-badge::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: var(--red-orange);
+            border-radius: 50%;
+            display: inline-block;
+            box-shadow: 0 0 10px var(--red-orange);
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: var(--white);
+            margin-bottom: 20px;
+            line-height: 1.15;
+            text-shadow: 0 4px 30px rgba(0,0,0,0.25);
+        }
+
+        .hero-title .highlight {
+            background: linear-gradient(135deg, var(--red-orange), #ff8a65);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 40px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 8px;
+        }
+
+        .hero-subtitle::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: var(--red-orange);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        /* Glassmorphic Stats Panel */
+        .hero-right {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .hero-stats-panel {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            width: 100%;
+            max-width: 380px;
+            box-shadow: var(--shadow-xl);
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .hero-stat-item {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .hero-stat-icon {
+            width: 54px;
+            height: 54px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: var(--red-orange-light);
+            flex-shrink: 0;
+            transition: var(--transition-fast);
+        }
+
+        .hero-stat-item:hover .hero-stat-icon {
+            background: var(--red-orange);
+            border-color: var(--red-orange);
+            transform: scale(1.1);
+            color: var(--white);
+        }
+
+        .hero-stat-details {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .hero-stat-number {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--white);
+            line-height: 1.1;
+        }
+
+        .hero-stat-number span {
+            color: var(--red-orange-light);
+        }
+
+        .hero-stat-label {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.7);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-top: 2px;
+        }
+
+        /* Scroll indicator */
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 3;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            animation: bounce 2s infinite;
+        }
+
+        .scroll-indicator span {
+            font-size: 0.7rem;
+            color: rgba(255,255,255,0.6);
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .scroll-mouse {
+            width: 24px;
+            height: 38px;
+            border: 2px solid rgba(255,255,255,0.4);
+            border-radius: 12px;
+            position: relative;
+        }
+
+        .scroll-mouse::after {
+            content: '';
+            position: absolute;
+            top: 6px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 7px;
+            background: var(--white);
+            border-radius: 2px;
+            animation: scrollWheel 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(8px); }
+        }
+
+        @keyframes scrollWheel {
+            0% { opacity: 1; top: 6px; }
+            100% { opacity: 0; top: 20px; }
+        }
+
+        /* Swiper pagination */
+        .hero .swiper-pagination-bullet {
+            width: 10px;
+            height: 10px;
+            background: rgba(255,255,255,0.4);
+            opacity: 1;
+        }
+
+        .hero .swiper-pagination-bullet-active {
+            background: var(--red-orange);
+            width: 28px;
+            border-radius: 5px;
+        }
+
+        /* ═══════════════════════════════════════
+           ABOUT SECTION & TIMELINE
+           ═══════════════════════════════════════ */
+        .about {
+            background: var(--white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 480px;
+            object-fit: cover;
+            border-radius: var(--radius-lg);
+            transition: var(--transition-medium);
+        }
+
+        .about-image::before {
+            content: '';
+            position: absolute;
+            top: -15px;
+            left: -15px;
+            width: 80px;
+            height: 80px;
+            border-top: 4px solid var(--red-orange);
+            border-left: 4px solid var(--red-orange);
+            border-radius: var(--radius-sm) 0 0 0;
+            z-index: 2;
+        }
+
+        .about-image::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            right: -15px;
+            width: 80px;
+            height: 80px;
+            border-bottom: 4px solid var(--blue-dark);
+            border-right: 4px solid var(--blue-dark);
+            border-radius: 0 0 var(--radius-sm) 0;
+            z-index: 2;
+        }
+
+        .about-experience-badge {
+            position: absolute;
+            bottom: 30px;
+            left: 30px;
+            background: linear-gradient(135deg, var(--red-orange), var(--red-orange-light));
+            color: var(--white);
+            padding: 20px 28px;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-lg);
+            z-index: 3;
+        }
+
+        .about-experience-badge .number {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.3rem;
+            font-weight: 900;
+            line-height: 1;
+        }
+
+        .about-experience-badge .text {
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 4px;
+        }
+
+        .about-text h2 {
+            font-size: 2.2rem;
+            color: var(--blue-dark);
+            margin-bottom: 20px;
+        }
+
+        .about-text h2 .accent {
+            color: var(--red-orange);
+        }
+
+        .about-text p {
+            color: var(--gray-medium);
+            margin-bottom: 16px;
+            font-size: 1rem;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-top: 30px;
+        }
+
+        .about-feature {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 16px;
+            background: var(--gray-light);
+            border-radius: var(--radius-sm);
+            transition: var(--transition-fast);
+        }
+
+        .about-feature:hover {
+            background: var(--blue-dark);
+            color: var(--white);
+            transform: translateX(5px);
+        }
+
+        .about-feature .icon {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, var(--red-orange), var(--red-orange-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .about-feature .icon svg {
+            width: 18px;
+            height: 18px;
+            fill: var(--white);
+        }
+
+        .about-feature span {
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* Timeline */
+        .timeline-section {
+            margin-top: 100px;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 40px 0;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 3px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--red-orange), var(--blue-dark));
+            border-radius: 2px;
+        }
+
+        .timeline-item {
+            position: relative;
+            width: 50%;
+            padding: 20px 40px;
+            opacity: 1; /* Relying on AOS for visibility rather than GSAP script */
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            text-align: right;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+            text-align: left;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            top: 30px;
+            width: 16px;
+            height: 16px;
+            background: var(--red-orange);
+            border: 3px solid var(--white);
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px var(--red-orange);
+            z-index: 1;
+        }
+
+        .timeline-item:nth-child(odd)::before {
+            right: -8px;
+        }
+
+        .timeline-item:nth-child(even)::before {
+            left: -8px;
+        }
+
+        .timeline-content {
+            background: var(--white);
+            padding: 24px;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition-fast);
+        }
+
+        .timeline-content:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .timeline-year {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 1.2rem;
+            color: var(--red-orange);
+            margin-bottom: 8px;
+        }
+
+        .timeline-content h4 {
+            font-size: 1.05rem;
+            color: var(--blue-dark);
+            margin-bottom: 6px;
+        }
+
+        .timeline-content p {
+            font-size: 0.9rem;
+            color: var(--gray-medium);
+        }
+
+        /* ═══════════════════════════════════════
+           FILIALES (SUBSIDIARIES)
+           ═══════════════════════════════════════ */
+        .filiales {
+            background: var(--gray-light);
+        }
+
+        .filiales-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .filiale-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition-medium);
+            cursor: pointer;
+            border: 1px solid transparent;
+            opacity: 1; /* Relying on AOS for visibility rather than GSAP conflict */
+        }
+
+        .filiale-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--red-orange), var(--blue-dark));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: var(--transition-medium);
+        }
+
+        .filiale-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .filiale-card:hover {
+            transform: translateY(-10px) perspective(1000px) rotateX(1deg);
+            box-shadow: var(--shadow-xl);
+            border-color: rgba(44, 95, 138, 0.08);
+        }
+
+        .filiale-icon {
+            width: 76px;
+            height: 76px;
+            margin: 0 auto 24px;
+            background: linear-gradient(135deg, var(--blue-dark), var(--blue-light));
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition-medium);
+        }
+
+        .filiale-card:hover .filiale-icon {
+            background: linear-gradient(135deg, var(--red-orange), var(--red-orange-light));
+            transform: rotateY(180deg);
+            border-radius: 50%;
+        }
+
+        .filiale-icon svg {
+            width: 34px;
+            height: 34px;
+            fill: var(--white);
+        }
+
+        .filiale-card h3 {
+            font-size: 1.25rem;
+            color: var(--blue-dark);
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .filiale-card p {
+            color: var(--gray-medium);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .filiale-tag {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 6px 18px;
+            background: var(--gray-light);
+            color: var(--blue-dark);
+            border-radius: var(--radius-xl);
+            font-size: 0.8rem;
+            font-weight: 600;
+            transition: var(--transition-fast);
+        }
+
+        .filiale-card:hover .filiale-tag {
+            background: var(--red-orange);
+            color: var(--white);
+        }
+
+        /* ═══════════════════════════════════════
+           SECTORS
+           ═══════════════════════════════════════ */
+        .secteurs {
+            background: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .secteurs::before {
+            content: '';
+            position: absolute;
+            top: -200px;
+            right: -200px;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(232, 75, 42, 0.05), transparent);
+            border-radius: 50%;
+        }
+
+        .secteurs-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .secteur-card {
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: var(--radius-lg);
+            background: var(--gray-light);
+            transition: var(--transition-medium);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .secteur-card::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 0;
+            background: linear-gradient(135deg, var(--blue-dark), var(--blue-light));
+            transition: var(--transition-medium);
+            z-index: 0;
+        }
+
+        .secteur-card:hover::after {
+            height: 100%;
+        }
+
+        .secteur-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .secteur-card > * {
+            position: relative;
+            z-index: 1;
+        }
+
+        .secteur-card:hover * {
+            color: var(--white) !important;
+        }
+
+        .secteur-icon {
+            font-size: 3rem;
+            margin-bottom: 16px;
+            display: block;
+            transition: var(--transition-fast);
+        }
+
+        .secteur-card:hover .secteur-icon {
+            transform: scale(1.2) rotate(5deg);
+        }
+
+        .secteur-card h4 {
+            font-size: 1rem;
+            color: var(--blue-dark);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* ═══════════════════════════════════════
+           CERTIFICATIONS
+           ═══════════════════════════════════════ */
+        .certifications {
+            background: linear-gradient(135deg, var(--blue-darker), var(--blue-dark));
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .certifications::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .certifications .section-header h2 {
+            color: var(--white);
+        }
+
+        .certifications .section-header h2::after {
+            background: linear-gradient(90deg, var(--red-orange), var(--red-orange-light));
+        }
+
+        .certifications .section-header p {
+            color: rgba(255,255,255,0.7);
+        }
+
+        .certif-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .certif-card {
+            text-align: center;
+            padding: 50px 30px;
+            border-radius: var(--radius-lg);
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.12);
+            transition: var(--transition-medium);
+        }
+
+        .certif-card:hover {
+            background: rgba(255,255,255,0.15);
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .certif-badge {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 24px;
+            border: 3px solid var(--red-orange);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            transition: var(--transition-medium);
+        }
+
+        .certif-card:hover .certif-badge {
+            border-color: var(--red-orange-light);
+            transform: rotate(360deg);
+        }
+
+        .certif-badge::after {
+            content: '';
+            position: absolute;
+            top: -6px;
+            left: -6px;
+            right: -6px;
+            bottom: -6px;
+            border: 2px dashed rgba(255,255,255,0.2);
+            border-radius: 50%;
+            animation: rotateBadge 20s linear infinite;
+        }
+
+        @keyframes rotateBadge {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .certif-badge span {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 0.85rem;
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        .certif-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+        }
+
+        .certif-card p {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.95rem;
+        }
+
+        /* ═══════════════════════════════════════
+           NEWS / ACTUALITES
+           ═══════════════════════════════════════ */
+        .actualites {
+            background: var(--gray-light);
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .news-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: var(--transition-medium);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .news-card:hover {
+            transform: translateY(-10px) perspective(1000px) rotateX(1deg);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .news-image {
+            width: 100%;
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .news-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-medium);
+        }
+
+        .news-card:hover .news-image img {
+            transform: scale(1.1);
+        }
+
+        .news-date {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            background: var(--red-orange);
+            color: var(--white);
+            padding: 6px 14px;
+            border-radius: var(--radius-sm);
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .news-body {
+            padding: 28px;
+        }
+
+        .news-body h3 {
+            font-size: 1.1rem;
+            color: var(--blue-dark);
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .news-body p {
+            color: var(--gray-medium);
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .news-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--red-orange);
+            font-weight: 700;
+            font-size: 0.9rem;
+            transition: var(--transition-fast);
+        }
+
+        .news-link:hover {
+            gap: 14px;
+            color: var(--blue-dark);
+        }
+
+        .news-link svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+            transition: var(--transition-fast);
+        }
+
+        /* ═══════════════════════════════════════
+           VALUES
+           ═══════════════════════════════════════ */
+        .valeurs {
+            background: var(--white);
+        }
+
+        .valeurs-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 24px;
+        }
+
+        .valeur-card {
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: var(--radius-lg);
+            background: var(--gray-light);
+            transition: var(--transition-medium);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .valeur-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: var(--red-orange);
+            border-radius: 0 0 4px 4px;
+            transition: var(--transition-fast);
+        }
+
+        .valeur-card:hover::before {
+            width: 100%;
+        }
+
+        .valeur-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            background: var(--white);
+        }
+
+        .valeur-icon {
+            width: 70px;
+            height: 70px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(44, 95, 138, 0.1), rgba(232, 75, 42, 0.1));
+            transition: var(--transition-medium);
+        }
+
+        .valeur-card:hover .valeur-icon {
+            animation: pulse 1s ease infinite;
+            background: linear-gradient(135deg, var(--blue-dark), var(--blue-light));
+        }
+
+        .valeur-card:hover .valeur-icon svg {
+            fill: var(--white);
+        }
+
+        .valeur-icon svg {
+            width: 32px;
+            height: 32px;
+            fill: var(--blue-dark);
+            transition: var(--transition-fast);
+        }
+
+        .valeur-card h4 {
+            font-size: 1rem;
+            color: var(--blue-dark);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* ═══════════════════════════════════════
+           CONTACT
+           ═══════════════════════════════════════ */
+        .contact {
+            background: var(--gray-light);
+            position: relative;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+        }
+
+        .contact-info h3 {
+            font-size: 1.8rem;
+            color: var(--blue-dark);
+            margin-bottom: 8px;
+        }
+
+        .contact-info > p {
+            color: var(--gray-medium);
+            margin-bottom: 10px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 20px;
+            background: var(--white);
+            border-radius: var(--radius-md);
+            transition: var(--transition-fast);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .contact-item:hover {
+            transform: translateX(8px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .contact-item-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--red-orange), var(--red-orange-light));
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .contact-item-icon svg {
+            width: 22px;
+            height: 22px;
+            fill: var(--white);
+        }
+
+        .contact-item-text h4 {
+            font-size: 0.95rem;
+            color: var(--blue-dark);
+            margin-bottom: 4px;
+        }
+
+        .contact-item-text p {
+            color: var(--gray-medium);
+            font-size: 0.9rem;
+        }
+
+        /* Map */
+        .contact-map {
+            width: 100%;
+            height: 200px;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            margin-top: 10px;
+            box-shadow: var(--shadow-md);
+            border: 3px solid var(--white);
+        }
+
+        .contact-map iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Form */
+        .contact-form {
+            background: var(--white);
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+        }
+
+        .contact-form h3 {
+            font-size: 1.5rem;
+            color: var(--blue-dark);
+            margin-bottom: 24px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--gray-text);
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 14px 18px;
+            border: 2px solid var(--gray-border);
+            border-radius: var(--radius-sm);
+            font-family: 'Open Sans', sans-serif;
+            font-size: 0.95rem;
+            transition: var(--transition-fast);
+            background: var(--gray-light);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--blue-dark);
+            background: var(--white);
+            box-shadow: 0 0 0 4px rgba(44, 95, 138, 0.1);
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 16px;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            position: relative;
+        }
+
+        .btn-submit .spinner {
+            display: none;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,0.3);
+            border-top-color: var(--white);
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+
+        .btn-submit.loading .spinner {
+            display: block;
+        }
+
+        .btn-submit.loading .btn-text {
+            display: none;
+        }
+
+        .form-success {
+            display: none;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .form-success.show {
+            display: block;
+        }
+
+        .form-success svg {
+            width: 60px;
+            height: 60px;
+            fill: #27ae60;
+            margin-bottom: 16px;
+        }
+
+        .form-success h4 {
+            color: var(--blue-dark);
+            margin-bottom: 8px;
+        }
+
+        .form-success p {
+            color: var(--gray-medium);
+        }
+
+        /* ═══════════════════════════════════════
+           FOOTER
+           ═══════════════════════════════════════ */
+        .footer {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: rgba(255,255,255,0.8);
+            padding: 80px 0 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3z' fill='%23ffffff' fill-opacity='0.02' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 50px;
+            padding-bottom: 60px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-brand img {
+            height: 50px;
+            margin-bottom: 16px;
+        }
+
+        .footer-brand .slogan {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--red-orange);
+            margin-bottom: 12px;
+        }
+
+        .footer-brand p {
+            font-size: 0.9rem;
+            line-height: 1.8;
+            color: rgba(255,255,255,0.6);
+        }
+
+        .footer h4 {
+            color: var(--white);
+            font-size: 1.1rem;
+            margin-bottom: 24px;
+            position: relative;
+            padding-bottom: 12px;
+        }
+
+        .footer h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 3px;
+            background: var(--red-orange);
+            border-radius: 2px;
+        }
+
+        .footer-links a {
+            display: block;
+            color: rgba(255,255,255,0.6);
+            padding: 6px 0;
+            font-size: 0.9rem;
+            transition: var(--transition-fast);
+        }
+
+        .footer-links a:hover {
+            color: var(--red-orange);
+            transform: translateX(5px);
+        }
+
+        .footer-contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 16px;
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.6);
+        }
+
+        .footer-contact-item svg {
+            width: 18px;
+            height: 18px;
+            fill: var(--red-orange);
+            flex-shrink: 0;
+            margin-top: 3px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 12px;
+            margin-top: 24px;
+        }
+
+        .social-link {
+            width: 44px;
+            height: 44px;
+            background: rgba(255,255,255,0.08);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition-fast);
+        }
+
+        .social-link:hover {
+            background: var(--red-orange);
+            transform: translateY(-4px);
+        }
+
+        .social-link svg {
+            width: 20px;
+            height: 20px;
+            fill: var(--white);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding: 24px 0;
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.4);
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-bottom a {
+            color: var(--red-orange);
+        }
+
+        /* ═══════════════════════════════════════
+           BACK TO TOP
+           ═══════════════════════════════════════ */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--red-orange), var(--red-orange-light));
+            color: var(--white);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            transition: var(--transition-fast);
+            box-shadow: 0 4px 15px rgba(232, 75, 42, 0.4);
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(232, 75, 42, 0.5);
+        }
+
+        .back-to-top svg {
+            width: 22px;
+            height: 22px;
+            fill: var(--white);
+        }
+
+        /* ═══════════════════════════════════════
+           LOADING SCREEN
+           ═══════════════════════════════════════ */
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--blue-darker), var(--blue-dark));
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.8s, visibility 0.8s;
+        }
+
+        .preloader.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .preloader-logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 2.5rem;
+            color: var(--white);
+            margin-bottom: 30px;
+            letter-spacing: 4px;
+        }
+
+        .preloader-logo .ibi {
+            color: var(--red-orange);
+        }
+
+        .preloader-bar {
+            width: 200px;
+            height: 4px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        .preloader-bar::after {
+            content: '';
+            display: block;
+            width: 40%;
+            height: 100%;
+            background: linear-gradient(90deg, var(--red-orange), var(--red-orange-light));
+            border-radius: 2px;
+            animation: loading 1.5s ease infinite;
+        }
+
+        /* ═══════════════════════════════════════
+           RESPONSIVE
+           ═══════════════════════════════════════ */
+        @media (max-width: 1200px) {
+            .hero-title { font-size: 2.8rem; }
+            .hero-grid { gap: 30px; }
+            .valeurs-grid { grid-template-columns: repeat(3, 1fr); }
+            .footer-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (max-width: 992px) {
+            .hero {
+                height: auto;
+                min-height: 100vh;
+                padding: 120px 0 60px 0;
+                display: flex;
+                align-items: center;
+            }
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .hero-left {
+                text-align: center;
+            }
+            .hero-subtitle::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            .hero-buttons {
+                justify-content: center;
+            }
+            .hero-right {
+                justify-content: center;
+            }
+            .hero-stats-panel {
+                max-width: 480px;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 20px;
+            }
+            .hero-stat-item {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section-padding { padding: 60px 0; }
+            .section-header h2 { font-size: 2rem; }
+
+            .hamburger { display: flex; }
+            .nav-links { display: none; }
+
+            .hero-title { font-size: 2.2rem; }
+            .hero-subtitle { font-size: 1.1rem; letter-spacing: 3px; }
+            .hero-stats-panel { grid-template-columns: 1fr 1fr; padding: 24px; }
+            .hero-stat-number { font-size: 1.8rem; }
+
+            .about-grid { grid-template-columns: 1fr; gap: 40px; }
+            .about-image { order: -1; }
+            .about-experience-badge { left: 20px; }
+            .about-features { grid-template-columns: 1fr; }
+
+            .timeline::before { left: 20px; }
+            .timeline-item { width: 100% !important; left: 0 !important; padding-left: 50px; text-align: left !important; }
+            .timeline-item::before { left: 12px !important; right: auto !important; }
+
+            .filiales-grid { grid-template-columns: 1fr; }
+            .secteurs-grid { grid-template-columns: repeat(2, 1fr); }
+            .certif-grid { grid-template-columns: 1fr; }
+            .news-grid { grid-template-columns: 1fr; }
+            .valeurs-grid { grid-template-columns: repeat(2, 1fr); }
+            .contact-grid { grid-template-columns: 1fr; }
+            .form-row { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title { font-size: 1.8rem; }
+            .hero-subtitle { font-size: 0.95rem; }
+            .hero-stats-panel { grid-template-columns: 1fr; gap: 20px; }
+            .secteurs-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+            .valeurs-grid { grid-template-columns: 1fr 1fr; }
+            .contact-form { padding: 24px; }
+        }
+
+        /* ═══════════════════════════════════════
+           PARTICLES BACKGROUND
+           ═══════════════════════════════════════ */
+        .particles-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            background: rgba(255,255,255,0.12);
+            border-radius: 50%;
+            animation: float linear infinite;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% {
+                transform: translateY(-100px) rotate(720deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ═══════ PRELOADER ═══════ -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-logo"><span class="ibi">IBI</span> GROUP</div>
+        <div class="preloader-bar"></div>
+    </div>
+
+    <!-- ═══════ NAVBAR ═══════ -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Navigation principale">
+        <div class="container">
+            <a href="#accueil" class="navbar-logo" aria-label="IBI Group - Retour à l'accueil">
+                <img src="logo_ibi_group.png" alt="Logo IBI Group SA" loading="eager">
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#accueil" class="active">Accueil</a>
+                <a href="#about">À propos</a>
+                <a href="#filiales">Nos filiales</a>
+                <a href="#secteurs">Secteurs</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#actualites">Actualités</a>
+                <a href="#contact" class="nav-cta" aria-label="Nous contacter">Nous contacter</a>
+            </div>
+            <div class="hamburger" id="hamburger" aria-label="Menu mobile" role="button" tabindex="0">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Navigation mobile">
+        <a href="#accueil" class="mobile-nav-link">Accueil</a>
+        <a href="#about" class="mobile-nav-link">À propos</a>
+        <a href="#filiales" class="mobile-nav-link">Nos filiales</a>
+        <a href="#secteurs" class="mobile-nav-link">Secteurs</a>
+        <a href="#certifications" class="mobile-nav-link">Certifications</a>
+        <a href="#actualites" class="mobile-nav-link">Actualités</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+    </div>
+
+    <!-- ═══════ HERO (Split Layout) ═══════ -->
+    <section class="hero" id="accueil">
+        <div class="swiper hero-swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="hero-slide-bg" style="background-image: url('hero_construction.png')"></div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="hero-slide-bg" style="background-image: url('hero_aviation.png')"></div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="hero-slide-bg" style="background-image: url('hero_energy.png')"></div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+
+        <div class="hero-overlay"></div>
+
+        <!-- Particles -->
+        <div class="particles-container" id="particles"></div>
+
+        <div class="container">
+            <div class="hero-grid">
+                <!-- Hero Left: Info content -->
+                <div class="hero-left">
+                    <div class="hero-badge">Holding Privée Malienne</div>
+                    <h1 class="hero-title" id="heroTitle">
+                        <span class="highlight">IBI GROUP SA</span><br>
+                        L'Excellence au Service de l'Afrique
+                    </h1>
+                    <p class="hero-subtitle" id="heroSubtitle">Let's Keep Moving</p>
+                    <div class="hero-buttons">
+                        <a href="#about" class="btn btn-primary" aria-label="Découvrir le Groupe">
+                            Découvrir le Groupe
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+                        </a>
+                        <a href="#filiales" class="btn btn-secondary" aria-label="Nos Réalisations">
+                            Nos Réalisations
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Right: Glassmorphic stats panel -->
+                <div class="hero-right">
+                    <div class="hero-stats-panel">
+                        <div class="hero-stat-item">
+                            <div class="hero-stat-icon">📅</div>
+                            <div class="hero-stat-details">
+                                <div class="hero-stat-number"><span class="count-up" data-target="30">0</span><span>+</span></div>
+                                <div class="hero-stat-label">Ans d'Expérience</div>
+                            </div>
+                        </div>
+                        <div class="hero-stat-item">
+                            <div class="hero-stat-icon">🏢</div>
+                            <div class="hero-stat-details">
+                                <div class="hero-stat-number"><span class="count-up" data-target="7">0</span></div>
+                                <div class="hero-stat-label">Filiales Actives</div>
+                            </div>
+                        </div>
+                        <div class="hero-stat-item">
+                            <div class="hero-stat-icon">🏗️</div>
+                            <div class="hero-stat-details">
+                                <div class="hero-stat-number"><span class="count-up" data-target="500">0</span><span>+</span></div>
+                                <div class="hero-stat-label">Projets Réalisés</div>
+                            </div>
+                        </div>
+                        <div class="hero-stat-item">
+                            <div class="hero-stat-icon">🌍</div>
+                            <div class="hero-stat-details">
+                                <div class="hero-stat-number"><span class="count-up" data-target="15">0</span><span>+</span></div>
+                                <div class="hero-stat-label">Pays d'Intervention</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-mouse"></div>
+        </div>
+    </section>
+
+    <!-- ═══════ ABOUT ═══════ -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image" data-aos="fade-right">
+                    <img src="about_ibi.png" alt="IBI Group SA - Leadership" loading="lazy">
+                    <div class="about-experience-badge">
+                        <div class="number">30+</div>
+                        <div class="text">Années d'Excellence</div>
+                    </div>
+                </div>
+                <div class="about-text" data-aos="fade-left">
+                    <h2>Qui sommes-<span class="accent">nous ?</span></h2>
+                    <p><strong>IBI Group SA</strong> est une holding privée malienne, fondée par <strong>Ibrahima Diawara</strong>, et s'est imposée comme un acteur incontournable du développement en Afrique de l'Ouest depuis 1994.</p>
+                    <p>Avec un portefeuille diversifié couvrant le BTP, l'aviation, l'énergie, le transport, l'agrobusiness et l'immobilier, le groupe contribue activement à la transformation du continent africain.</p>
+                    <p>Certifié <strong>ISO 9001, ISO 45001 et ISO 14001</strong>, IBI Group SA s'engage à respecter les plus hauts standards internationaux en matière de qualité, sécurité et environnement.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="icon">
+                                <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                            </div>
+                            <span>Certifié ISO</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="icon">
+                                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                            </div>
+                            <span>30+ ans</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="icon">
+                                <svg viewBox="0 0 24 24"><path d="M3.5 18.49l6-6.01 4 4L22 6.92l-1.41-1.41-7.09 7.97-4-4L2 16.99z"/></svg>
+                            </div>
+                            <span>7 Filiales</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="icon">
+                                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                            </div>
+                            <span>15+ Pays</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Timeline (Notre Histoire) -->
+            <div class="timeline-section">
+                <div class="section-header" data-aos="fade-up">
+                    <h2>Notre Histoire</h2>
+                    <p>Plus de trois décennies de croissance et d'innovation au service de l'Afrique</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item" data-aos="fade-right">
+                        <div class="timeline-content">
+                            <div class="timeline-year">1994</div>
+                            <h4>Fondation du Groupe</h4>
+                            <p>Création d'IBI Group par Ibrahima Diawara à Bamako, Mali</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-left">
+                        <div class="timeline-content">
+                            <div class="timeline-year">2000</div>
+                            <h4>Expansion BTP</h4>
+                            <p>Lancement de BUILDERS, filiale dédiée au génie civil et aux grands travaux</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-right">
+                        <div class="timeline-content">
+                            <div class="timeline-year">2008</div>
+                            <h4>Diversification</h4>
+                            <p>Création de MALIANAERO pour le transport aérien et de DIAWEI pour la logistique</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-left">
+                        <div class="timeline-content">
+                            <div class="timeline-year">2015</div>
+                            <h4>Certifications ISO</h4>
+                            <p>Obtention des certifications ISO 9001, ISO 45001 et ISO 14001</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-right">
+                        <div class="timeline-content">
+                            <div class="timeline-year">2020</div>
+                            <h4>Rayonnement Continental</h4>
+                            <p>Présence dans plus de 15 pays africains, 500+ projets réalisés</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-left">
+                        <div class="timeline-content">
+                            <div class="timeline-year">2024</div>
+                            <h4>Vision Durable</h4>
+                            <p>Engagement renforcé dans l'énergie renouvelable et le développement durable</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ FILIALES ═══════ -->
+    <section class="filiales section-padding" id="filiales">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Nos Filiales</h2>
+                <p>Un écosystème intégré de 7 entreprises au service du développement africain</p>
+            </div>
+            <div class="filiales-grid">
+                <!-- BUILDERS -->
+                <div class="filiale-card" data-aos="fade-up">
+                    <div class="filiale-icon">
+                        <svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                    </div>
+                    <h3>Builders</h3>
+                    <p>BTP, Génie civil & Assainissement. Réalisation de grands chantiers d'infrastructure en Afrique de l'Ouest.</p>
+                    <span class="filiale-tag">Construction</span>
+                </div>
+                <!-- STONES -->
+                <div class="filiale-card" data-aos="fade-up">
+                    <div class="filiale-icon">
+                        <svg viewBox="0 0 24 24"><path d="M19 12h-2v3h-3v2h5v-5zM7 9h3V7H5v5h2V9zm14-6H3c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16.01H3V4.99h18v14.02z"/></svg>
+                    </div>
+                    <h3>Stones</h3>
+                    <p>Production et fourniture de matériaux de construction de haute qualité pour le marché ouest-africain.</p>
+                    <span class="filiale-tag">Matériaux</span>
+                </div>
+                <!-- MALIANAERO -->
+                <div class="filiale-card" data-aos="fade-up">
+                    <div class="filiale-icon">
+                        <svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
+                    </div>
+                    <h3>MaliAnAero</h3>
+                    <p>Aviation et transport aérien. Services de fret aérien et logistique aéronautique en Afrique.</p>
+                    <span class="filiale-tag">Aviation</span>
+                </div>
+                <!-- DIAWEI -->
+                <div class="filiale-card" data-aos="fade-up">
+                    <div class="filiale-icon">
+                        <svg viewBox="0 0 24 24"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+                    </div>
+                    <h3>DiaWei</h3>
+                    <p>Transport terrestre et logistique intégrée. Chaîne d'approvisionnement fiable et solutions de fret.</p>
+                    <span class="filiale-tag">Transport</span>
+                </div>
+                <!-- BELALE -->
+                <div class="filiale-card" data-aos="fade-up">
+                    <div class="filiale-icon">
+                        <svg viewBox="0 0 24 24"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg>
+                    </div>
+                    <h3>Bélalé</h3>
+                    <p>Énergie et électrification. Solutions énergétiques durables pour le développement des communautés.</p>
+                    <span class="filiale-tag">Énergie</span>
+                </div>
+                <!-- DIAZON -->
+                <div class="filiale-card" data-aos="fade-up">
+                    <div class="filiale-icon">
+                        <svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z"/></svg>
+                    </div>
+                    <h3>Diazon</h3>
+                    <p>Agrobusiness et agroforesterie. Développement agricole durable et valorisation des ressources naturelles.</p>
+                    <span class="filiale-tag">Agrobusiness</span>
+                </div>
+                <!-- SKYRES -->
+                <div class="filiale-card" data-aos="fade-up">
+                    <div class="filiale-icon">
+                        <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+                    </div>
+                    <h3>SkyRes</h3>
+                    <p>Immobilier et développement foncier. Projets résidentiels et commerciaux de haute qualité.</p>
+                    <span class="filiale-tag">Immobilier</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ SECTEURS ═══════ -->
+    <section class="secteurs section-padding" id="secteurs">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Nos Secteurs d'Activité</h2>
+                <p>Un portefeuille diversifié couvrant les secteurs stratégiques du développement africain</p>
+            </div>
+            <div class="secteurs-grid">
+                <div class="secteur-card" data-aos="zoom-in" data-aos-delay="100">
+                    <span class="secteur-icon">✈️</span>
+                    <h4>Aviation</h4>
+                </div>
+                <div class="secteur-card" data-aos="zoom-in" data-aos-delay="150">
+                    <span class="secteur-icon">🏗️</span>
+                    <h4>BTP</h4>
+                </div>
+                <div class="secteur-card" data-aos="zoom-in" data-aos-delay="200">
+                    <span class="secteur-icon">💧</span>
+                    <h4>Eau Potable</h4>
+                </div>
+                <div class="secteur-card" data-aos="zoom-in" data-aos-delay="250">
+                    <span class="secteur-icon">⚡</span>
+                    <h4>Énergie</h4>
+                </div>
+                <div class="secteur-card" data-aos="zoom-in" data-aos-delay="300">
+                    <span class="secteur-icon">🚛</span>
+                    <h4>Transport</h4>
+                </div>
+                <div class="secteur-card" data-aos="zoom-in" data-aos-delay="350">
+                    <span class="secteur-icon">⛏️</span>
+                    <h4>Mines</h4>
+                </div>
+                <div class="secteur-card" data-aos="zoom-in" data-aos-delay="400">
+                    <span class="secteur-icon">🌾</span>
+                    <h4>Agrobusiness</h4>
+                </div>
+                <div class="secteur-card" data-aos="zoom-in" data-aos-delay="450">
+                    <span class="secteur-icon">🏠</span>
+                    <h4>Immobilier</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ CERTIFICATIONS ═══════ -->
+    <section class="certifications section-padding" id="certifications">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Certifications & Distinctions</h2>
+                <p>Alignés sur les standards internationaux de qualité, sécurité et environnement</p>
+            </div>
+            <div class="certif-grid">
+                <div class="certif-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="certif-badge">
+                        <span>ISO<br>9001</span>
+                    </div>
+                    <h3>Management de la Qualité</h3>
+                    <p>Système de management de la qualité garantissant l'excellence et la satisfaction client à chaque projet.</p>
+                </div>
+                <div class="certif-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="certif-badge">
+                        <span>ISO<br>45001</span>
+                    </div>
+                    <h3>Santé & Sécurité au Travail</h3>
+                    <p>Protection et bien-être de nos collaborateurs selon les normes internationales les plus strictes.</p>
+                </div>
+                <div class="certif-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="certif-badge">
+                        <span>ISO<br>14001</span>
+                    </div>
+                    <h3>Management Environnemental</h3>
+                    <p>Engagement fort pour la préservation de l'environnement et le développement durable en Afrique.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ ACTUALITÉS ═══════ -->
+    <section class="actualites section-padding" id="actualites">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Actualités & Réalisations</h2>
+                <p>Restez informé des dernières nouvelles et réalisations du groupe IBI</p>
+            </div>
+            <div class="news-grid">
+                <div class="news-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="news-image">
+                        <img src="news_chantier.png" alt="Chantier SOMAPEP Nioro du Sahel" loading="lazy">
+                        <div class="news-date">Mars 2024</div>
+                    </div>
+                    <div class="news-body">
+                        <h3>Chantier SOMAPEP — Nioro du Sahel</h3>
+                        <p>IBI Group à travers sa filiale BUILDERS a remporté le marché d'adduction d'eau potable de la ville de Nioro du Sahel, un projet majeur pour l'accès à l'eau dans la région.</p>
+                        <a href="#" class="news-link" aria-label="Lire plus sur le chantier SOMAPEP">
+                            Lire plus
+                            <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="news-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="news-image">
+                        <img src="hero_construction.png" alt="Participation FEBAK 2020" loading="lazy">
+                        <div class="news-date">Décembre 2020</div>
+                    </div>
+                    <div class="news-body">
+                        <h3>Participation à la FEBAK 2020</h3>
+                        <p>IBI Group SA a participé activement à la Foire Exposition de Bamako (FEBAK), présentant ses solutions innovantes dans les secteurs du BTP, de l'énergie et du transport.</p>
+                        <a href="#" class="news-link" aria-label="Lire plus sur la FEBAK 2020">
+                            Lire plus
+                            <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="news-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="news-image">
+                        <img src="about_ibi.png" alt="Visite UBA" loading="lazy">
+                        <div class="news-date">Juin 2023</div>
+                    </div>
+                    <div class="news-body">
+                        <h3>Partenariat Stratégique avec UBA</h3>
+                        <p>Signature d'un accord de partenariat stratégique avec United Bank for Africa pour le financement de projets d'infrastructure majeurs en Afrique de l'Ouest.</p>
+                        <a href="#" class="news-link" aria-label="Lire plus sur le partenariat UBA">
+                            Lire plus
+                            <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ VALEURS ═══════ -->
+    <section class="valeurs section-padding" id="valeurs">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Nos Valeurs</h2>
+                <p>Les piliers qui guident chacune de nos actions et engagements</p>
+            </div>
+            <div class="valeurs-grid">
+                <div class="valeur-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="valeur-icon">
+                        <svg viewBox="0 0 24 24"><path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg>
+                    </div>
+                    <h4>Innovation</h4>
+                </div>
+                <div class="valeur-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="valeur-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    </div>
+                    <h4>Excellence</h4>
+                </div>
+                <div class="valeur-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="valeur-icon">
+                        <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg>
+                    </div>
+                    <h4>Qualité</h4>
+                </div>
+                <div class="valeur-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="valeur-icon">
+                        <svg viewBox="0 0 24 24"><path d="M14 6l-3.75 5 2.85 3.8-1.6 1.2C9.81 13.75 7 10 7 10l-6 8h22L14 6z"/></svg>
+                    </div>
+                    <h4>Environnement</h4>
+                </div>
+                <div class="valeur-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="valeur-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+                    </div>
+                    <h4>Sécurité</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ CONTACT ═══════ -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Contactez-Nous</h2>
+                <p>Parlons de vos projets. Notre équipe est à votre disposition.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Restons en Contact</h3>
+                    <p>N'hésitez pas à nous contacter pour toute question ou demande de partenariat. Nous serons ravis de vous accompagner.</p>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        </div>
+                        <div class="contact-item-text">
+                            <h4>Adresse</h4>
+                            <p>Hamdallaye ACI 2000, Avenue du Mali, Face APEJ,<br>Rue 317 Porte 140 – BP 2784, Bamako, Mali</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        </div>
+                        <div class="contact-item-text">
+                            <h4>Téléphone</h4>
+                            <p>+223 20 22 01 91<br>+223 20 22 01 98 (Fax)</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        </div>
+                        <div class="contact-item-text">
+                            <h4>Email</h4>
+                            <p>info@ibigroupe.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-map">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3830.4!2d-8.0029!3d12.6392!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDM4JzIxLjEiTiA4wrAwMCcxMC40Ilc!5e0!3m2!1sfr!2sml!4v1234567890" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Localisation IBI Group SA - Bamako, Mali">
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="contact-form" data-aos="fade-left" id="contactFormContainer">
+                    <h3>Envoyez-nous un Message</h3>
+                    <form id="contactForm" aria-label="Formulaire de contact">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nom complet *</label>
+                                <input type="text" id="name" name="name" placeholder="Votre nom" required aria-required="true">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" placeholder="votre@email.com" required aria-required="true">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Objet *</label>
+                            <select id="subject" name="subject" required aria-required="true">
+                                <option value="">Sélectionnez un objet</option>
+                                <option value="partenariat">Demande de partenariat</option>
+                                <option value="devis">Demande de devis</option>
+                                <option value="information">Demande d'information</option>
+                                <option value="emploi">Candidature / Emploi</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" placeholder="Décrivez votre projet ou votre demande..." required aria-required="true"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-secondary btn-submit" id="submitBtn" aria-label="Envoyer le message">
+                            <span class="btn-text">Envoyer le Message</span>
+                            <div class="spinner"></div>
+                        </button>
+                    </form>
+                    <div class="form-success" id="formSuccess">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                        <h4>Message Envoyé avec Succès !</h4>
+                        <p>Merci de nous avoir contacté. Notre équipe vous répondra dans les plus brefs délais.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════ FOOTER ═══════ -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="logo_ibi_group.png" alt="Logo IBI Group SA" loading="lazy">
+                    <div class="slogan">LET'S KEEP MOVING</div>
+                    <p>IBI Group SA est une holding privée malienne, acteur incontournable du développement en Afrique de l'Ouest depuis 1994. Nous construisons l'avenir du continent.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="LinkedIn IBI Group">
+                            <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook IBI Group">
+                            <svg viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter IBI Group">
+                            <svg viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <div class="footer-links">
+                        <a href="#accueil">Accueil</a>
+                        <a href="#about">À propos</a>
+                        <a href="#filiales">Nos Filiales</a>
+                        <a href="#secteurs">Secteurs</a>
+                        <a href="#certifications">Certifications</a>
+                        <a href="#actualites">Actualités</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Nos Filiales</h4>
+                    <div class="footer-links">
+                        <a href="#filiales">Builders</a>
+                        <a href="#filiales">Stones</a>
+                        <a href="#filiales">MaliAnAero</a>
+                        <a href="#filiales">DiaWei</a>
+                        <a href="#filiales">Bélalé</a>
+                        <a href="#filiales">Diazon</a>
+                        <a href="#filiales">SkyRes</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Coordonnées</h4>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        <span>Hamdallaye ACI 2000, Bamako, Mali</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        <span>+223 20 22 01 91</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        <span>info@ibigroupe.com</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 <a href="#accueil">IBI Group SA</a>. Tous droits réservés. | Conçu avec ❤️ au Mali</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Retour en haut de page">
+        <svg viewBox="0 0 24 24"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
+    </button>
+
+    <!-- ═══════ SCRIPTS ═══════ -->
+    <!-- AOS.js -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- Swiper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        // ═══════════════════════════════════════
+        // PRELOADER
+        // ═══════════════════════════════════════
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('preloader').classList.add('hidden');
+                initHeroAnimations();
+            }, 1000);
+        });
+
+        // ═══════════════════════════════════════
+        // AOS INIT
+        // ═══════════════════════════════════════
+        AOS.init({
+            duration: 800,
+            easing: 'ease-out-cubic',
+            once: true,
+            offset: 50
+        });
+
+        // ═══════════════════════════════════════
+        // SWIPER HERO SLIDER
+        // ═══════════════════════════════════════
+        const heroSwiper = new Swiper('.hero-swiper', {
+            loop: true,
+            autoplay: {
+                delay: 6000,
+                disableOnInteraction: false,
+            },
+            effect: 'fade',
+            fadeEffect: {
+                crossFade: true
+            },
+            speed: 1500,
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+        });
+
+        // ═══════════════════════════════════════
+        // NAVBAR SCROLL BEHAVIOR
+        // ═══════════════════════════════════════
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', () => {
+            const scrollY = window.scrollY;
+
+            // Navbar style change
+            if (scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+
+            // Back to top visibility
+            if (scrollY > 500) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+
+            updateActiveNav();
+        });
+
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // ═══════════════════════════════════════
+        // ACTIVE NAV LINK ON SCROLL
+        // ═══════════════════════════════════════
+        function updateActiveNav() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-links a:not(.nav-cta)');
+            let current = '';
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 120;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        // ═══════════════════════════════════════
+        // HAMBURGER MENU (MOBILE)
+        // ═══════════════════════════════════════
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+            document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+        });
+
+        // ═══════════════════════════════════════
+        // HERO ANIMATIONS (GSAP)
+        // ═══════════════════════════════════════
+        function initHeroAnimations() {
+            const tl = gsap.timeline();
+
+            tl.from('.hero-badge', {
+                y: -30,
+                opacity: 0,
+                duration: 0.8,
+                ease: 'power3.out'
+            })
+            .from('#heroTitle', {
+                y: 40,
+                opacity: 0,
+                duration: 1,
+                ease: 'power3.out'
+            }, '-=0.5')
+            .from('.hero-subtitle', {
+                y: 20,
+                opacity: 0,
+                duration: 0.8,
+                ease: 'power3.out'
+            }, '-=0.6')
+            .from('.hero-buttons', {
+                y: 30,
+                opacity: 0,
+                duration: 0.8,
+                ease: 'power3.out'
+            }, '-=0.5')
+            .from('.hero-stats-panel', {
+                x: 50,
+                opacity: 0,
+                duration: 1.2,
+                ease: 'power4.out'
+            }, '-=1')
+            .from('.hero-stat-item', {
+                y: 20,
+                opacity: 0,
+                duration: 0.6,
+                stagger: 0.15,
+                ease: 'power2.out'
+            }, '-=0.6');
+
+            typeWriter();
+        }
+
+        // ═══════════════════════════════════════
+        // TYPEWRITER EFFECT
+        // ═══════════════════════════════════════
+        function typeWriter() {
+            const element = document.getElementById('heroSubtitle');
+            const text = "Let's Keep Moving";
+            element.textContent = '';
+            let i = 0;
+
+            function type() {
+                if (i < text.length) {
+                    element.textContent += text.charAt(i);
+                    i++;
+                    setTimeout(type, 80);
+                }
+            }
+
+            setTimeout(type, 1500);
+        }
+
+        // ═══════════════════════════════════════
+        // COUNT-UP ANIMATION
+        // ═══════════════════════════════════════
+        const counters = document.querySelectorAll('.count-up');
+        let countersStarted = false;
+
+        function startCountUp() {
+            if (countersStarted) return;
+
+            const targetSection = document.querySelector('.hero-stats-panel');
+            if (!targetSection) return;
+            
+            const rect = targetSection.getBoundingClientRect();
+
+            if (rect.top < window.innerHeight && rect.bottom > 0) {
+                countersStarted = true;
+                counters.forEach(counter => {
+                    const target = parseInt(counter.getAttribute('data-target'));
+                    const duration = 2000;
+                    const step = target / (duration / 16);
+                    let current = 0;
+
+                    function update() {
+                        current += step;
+                        if (current < target) {
+                            counter.textContent = Math.floor(current);
+                            requestAnimationFrame(update);
+                        } else {
+                            counter.textContent = target;
+                        }
+                    }
+
+                    update();
+                });
+            }
+        }
+
+        window.addEventListener('scroll', startCountUp);
+        setTimeout(startCountUp, 2000);
+
+        // ═══════════════════════════════════════
+        // GSAP SCROLL TRIGGER ANIMATIONS (Non-conflicting)
+        // ═══════════════════════════════════════
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Parallax scroll on footer background
+        gsap.to('.footer', {
+            backgroundPositionY: '-60px',
+            ease: 'none',
+            scrollTrigger: {
+                trigger: '.footer',
+                start: 'top bottom',
+                end: 'bottom top',
+                scrub: true
+            }
+        });
+
+        // ═══════════════════════════════════════
+        // FLOATING PARTICLES
+        // ═══════════════════════════════════════
+        function createParticles() {
+            const container = document.getElementById('particles');
+            const particleCount = 20;
+
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                const size = Math.random() * 5 + 2;
+                particle.style.width = size + 'px';
+                particle.style.height = size + 'px';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.animationDuration = (Math.random() * 12 + 8) + 's';
+                particle.style.animationDelay = (Math.random() * 8) + 's';
+                container.appendChild(particle);
+            }
+        }
+        createParticles();
+
+        // ═══════════════════════════════════════
+        // CONTACT FORM SUBMISSION
+        // ═══════════════════════════════════════
+        const contactForm = document.getElementById('contactForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const formSuccess = document.getElementById('formSuccess');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            submitBtn.classList.add('loading');
+            submitBtn.disabled = true;
+
+            setTimeout(() => {
+                submitBtn.classList.remove('loading');
+                contactForm.style.display = 'none';
+                formSuccess.classList.add('show');
+
+                setTimeout(() => {
+                    contactForm.style.display = 'block';
+                    contactForm.reset();
+                    formSuccess.classList.remove('show');
+                    submitBtn.disabled = false;
+                }, 5000);
+            }, 2000);
+        });
+
+        // ═══════════════════════════════════════
+        // SMOOTH SCROLL FOR ANCHOR LINKS
+        // ═══════════════════════════════════════
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 90;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // ═══════════════════════════════════════
+        // RIPPLE EFFECT ON BUTTONS
+        // ═══════════════════════════════════════
+        document.querySelectorAll('.btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                const ripple = document.createElement('span');
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+
+                ripple.style.cssText = `
+                    position: absolute;
+                    width: ${size}px;
+                    height: ${size}px;
+                    left: ${x}px;
+                    top: ${y}px;
+                    background: rgba(255,255,255,0.3);
+                    border-radius: 50%;
+                    transform: scale(0);
+                    animation: rippleEffect 0.6s ease-out;
+                    pointer-events: none;
+                `;
+
+                this.appendChild(ripple);
+                setTimeout(() => ripple.remove(), 600);
+            });
+        });
+
+        // Add ripple keyframe dynamically
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes rippleEffect {
+                to {
+                    transform: scale(4);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+
+</body>
+</html>
